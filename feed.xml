@@ -1,14 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Take Down Notice</title>
-  <subtitle></subtitle>
-  <link href="/feed.xml" rel="self"/>
-  <link href="/"/>
-  <updated>2026-12-15T02:41:09Z</updated>
-  <id></id>
-  <author>
-    <name>Ike and Joe</name>
-    <email>hello@takedownnotice.rocks</email>
-  </author>
-  
-</feed>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Take Down Notice</title>
+    <link>https://takedownnotice.rocks/</link>
+    <atom:link href="https://takedownnotice.rocks/feed.xml" rel="self" type="application/rss+xml" />
+    <description>A weekly hour-long show of songs and commentary. A man on the street; on the beat. These are some of my favorite songs and I want to talk with you about them. Cheers!</description>
+    <language>en</language>
+    <copyright>Take Down Notice</copyright>
+    <image>
+      <url>https://takedownnotice.rocks/images/podcast-cover.jpg</url>
+      <title>Take Down Notice</title>
+      <link>https://takedownnotice.rocks/</link>
+    </image>
+    <itunes:image href="https://takedownnotice.rocks/images/podcast-cover.jpg" />
+    <itunes:summary>A weekly hour-long show of songs and commentary. A man on the street; on the beat. These are some of my favorite songs and I want to talk with you about them. Cheers!</itunes:summary>
+    <itunes:subtitle>Take Down Notice: with Joe Sepi</itunes:subtitle>
+    <itunes:author>Joe Sepi</itunes:author>
+    <itunes:owner>
+      <itunes:name>Joe Sepi</itunes:name>
+      <itunes:email>joesepi@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:category text="Arts" />
+    <itunes:type>episodic</itunes:type>
+    <itunes:complete>Yes</itunes:complete>
+    <item>
+      <title>Episode 07 - Before the accident</title>
+      <itunes:title>Before the accident</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/007/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-11-20_episode_07_-_before_the_accident.mp3" length="60413658" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-11-20_episode_07_-_before_the_accident.mp3</guid>
+      <pubDate>Fri, 20 Nov 2015 10:01:10 -0800</pubDate>
+      <itunes:duration>1:02:30</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 06 - Dark Feelz</title>
+      <itunes:title>Dark Feelz</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/006/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-11-20_episode_06_-_dark_feelz.mp3" length="59701852" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-11-20_episode_06_-_dark_feelz.mp3</guid>
+      <pubDate>Fri, 20 Nov 2015 09:43:17 -0800</pubDate>
+      <itunes:duration>1:01:46</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 05 - Anexploration</title>
+      <itunes:title>Anexploration</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/005/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-10-16_episode_05_-_anexploration.mp3" length="73136942" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-10-16_episode_05_-_anexploration.mp3</guid>
+      <pubDate>Fri, 16 Oct 2015 18:35:52 -0700</pubDate>
+      <itunes:duration>50:30</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 04 - How do</title>
+      <itunes:title>How do</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/004/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-10-09_episode_04_-_how_do.mp3" length="103808661" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-10-09_episode_04_-_how_do.mp3</guid>
+      <pubDate>Fri, 09 Oct 2015 16:51:53 -0700</pubDate>
+      <itunes:duration>1:11:48</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 03 - A fool&#39;s revenge</title>
+      <itunes:title>A fool&#39;s revenge</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/003/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-09-29_episode_3_-_a_fools_revenge.mp3" length="81082139" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-09-29_episode_3_-_a_fools_revenge.mp3</guid>
+      <pubDate>Tue, 29 Sep 2015 05:18:00 -0700</pubDate>
+      <itunes:duration>56:01</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 02 - Here we go again</title>
+      <itunes:title>Here we go again</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/002/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-09-14_episode_2_-_here_we_go_again.mp3" length="87874306" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-09-14_episode_2_-_here_we_go_again.mp3</guid>
+      <pubDate>Mon, 14 Sep 2015 10:04:00 -0700</pubDate>
+      <itunes:duration>1:00:31</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    <item>
+      <title>Episode 01 - An Inaugural Ball</title>
+      <itunes:title>An Inaugural Ball</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <description>Take Down Notice</description>
+      <link>https://takedownnotice.rocks/episodes/001/</link>
+      <enclosure url="https://audio.sometotal.com/take-down-notice/podcast/2015-08-21_episode_1-_an_inaugural_ball.mp3" length="88066149" type="audio/mpeg" />
+      <guid isPermaLink="false">http://www.radionope.com/podcasts/takedownnotice/?name=2015-08-21_episode_1-_an_inaugural_ball.mp3</guid>
+      <pubDate>Thu, 20 Aug 2015 21:00:00 -0700</pubDate>
+      <itunes:duration>1:00:39</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+  </channel>
+</rss>
