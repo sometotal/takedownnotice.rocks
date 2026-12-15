@@ -18,7 +18,8 @@
             {% if item.data.description %}
               <p>{{item.data.description}}</p>
             {% endif %}
-            <p><a href="{{item.data.listen}}" target="_blank">Listen or download</a></p>
+            <audio class="episode-audio" controls preload="none" src="{{item.data.listen}}"></audio>
+            <p><a href="{{item.data.listen}}" target="_blank" rel="noopener">Download MP3</a></p>
           </li>
         {% endfor %}
       </ul>

@@ -21,3 +21,9 @@
 @import "./_partials/page";
 @import "./_partials/post-tags";
 @import "./_partials/site-title";
+
+.episode-audio {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+}
