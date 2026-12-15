@@ -24,7 +24,8 @@
         <div class="l-container l-measure">
           <div class="l-stack" >
             {{ content | safe }}
-            <a href="{{listen}}" target="_blank">Listen or download</a>
+            <audio class="episode-audio" controls preload="none" src="{{listen}}"></audio>
+            <p><a href="{{listen}}" target="_blank" rel="noopener">Download MP3</a></p>
           </div>
         </div>
       </div>
