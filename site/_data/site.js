@@ -5,7 +5,7 @@ module.exports = {
   url: "",
   authorEmail: "hello@takedownnotice.rocks",
   // authorHandle: "@TakeDownNotice",
-  authorName: "Ike and Joe",
+  authorName: "Joe Sepi",
   episodesPerPage: 8,
   socialImage: "/img/social.jpg",
   theme: {
