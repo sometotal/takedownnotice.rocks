@@ -1,30 +1,48 @@
 ---
 permalink: '/feed.xml'
+eleventyExcludeFromCollections: true
 ---
+{%- set base = "https://takedownnotice.rocks" -%}
+{%- set summary = "A weekly hour-long show of songs and commentary. A man on the street; on the beat. These are some of my favorite songs and I want to talk with you about them. Cheers!" -%}
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <title>{{ site.name }}</title>
-  <subtitle></subtitle>
-  <link href="{{ site.url }}{{ permalink }}" rel="self"/>
-  <link href="{{ site.url }}/"/>
-  <updated>{{ collections.posts | rssLastUpdatedDate }}</updated>
-  <id>{{ site.url }}</id>
-  <author>
-    <name>{{ site.authorName }}</name>
-    <email>{{ site.authorEmail }}</email>
-  </author>
-  {% for post in collections.posts %}
-    {% set absolutePostUrl %}{{ site.url }}{{ post.url | url }}{% endset %}
-    <entry>
-      <title>{{ post.data.title }}</title>
-      <link href="{{ absolutePostUrl }}"/>
-      <updated>{{ post.date | rssDate }}</updated>
-      <id>{{ absolutePostUrl }}</id>
-      <content type="html">
-        <![CDATA[
-      {{ post.templateContent | safe }}
-    ]]>
-      </content>
-    </entry>
-  {% endfor %}
-</feed>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Take Down Notice</title>
+    <link>{{ base }}/</link>
+    <atom:link href="{{ base }}/feed.xml" rel="self" type="application/rss+xml" />
+    <description>{{ summary }}</description>
+    <language>en</language>
+    <copyright>Take Down Notice</copyright>
+    <image>
+      <url>{{ base }}/images/podcast-cover.jpg</url>
+      <title>Take Down Notice</title>
+      <link>{{ base }}/</link>
+    </image>
+    <itunes:image href="{{ base }}/images/podcast-cover.jpg" />
+    <itunes:summary>{{ summary }}</itunes:summary>
+    <itunes:subtitle>Take Down Notice: with Joe Sepi</itunes:subtitle>
+    <itunes:author>Joe Sepi</itunes:author>
+    <itunes:owner>
+      <itunes:name>Joe Sepi</itunes:name>
+      <itunes:email>joesepi@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:category text="Arts" />
+    <itunes:type>episodic</itunes:type>
+    <itunes:complete>Yes</itunes:complete>
+    {%- for episode in collections.episodes %}
+    <item>
+      <title>{{ episode.data.feedTitle or episode.data.title }}</title>
+      <itunes:title>{{ episode.data.title }}</itunes:title>
+      <itunes:episode>{{ episode.data.id }}</itunes:episode>
+      <description>{{ episode.data.description or "Take Down Notice" }}</description>
+      <link>{{ base }}{{ episode.url }}</link>
+      <enclosure url="{{ episode.data.listen }}" length="{{ episode.data.length }}" type="audio/mpeg" />
+      <guid isPermaLink="false">{{ episode.data.guid or (base + episode.url) }}</guid>
+      <pubDate>{{ episode.data.pubDate }}</pubDate>
+      <itunes:duration>{{ episode.data.duration }}</itunes:duration>
+      <itunes:author>Joe Sepi</itunes:author>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>
